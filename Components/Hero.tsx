@@ -293,7 +293,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 4, repeat: Infinity }}
-            className="absolute bottom-16 -left-2 md:left-0 bg-[#17151f]/90 backdrop-blur-xl border border-cyan-400/40 rounded-2xl p-4 shadow-[0_0_25px_rgba(34,211,238,0.10)]"
+            className="absolute bottom-6 -left-2 md:left-0 bg-[#17151f]/90 backdrop-blur-xl border border-cyan-400/40 rounded-2xl p-4 shadow-[0_0_25px_rgba(34,211,238,0.10)]"
           >
             <div className="flex items-center gap-3">
               <div className="p-3 rounded-xl bg-gradient-to-br from-purple-500/30 to-cyan-400/20 text-cyan-300">
@@ -308,7 +308,7 @@ export default function Hero() {
           </motion.div>
 
           {/* Software Engineer Floating Box */}
-          <div className="absolute top-24 -right-1 md:right-0 border border-cyan-400/40 bg-[#17151f]/90 backdrop-blur-xl rounded-xl px-4 py-3 shadow-[0_0_25px_rgba(34,211,238,0.10)]">
+          <div className="absolute -top-5 right-0 md:top-24 md:right-0 z-20 border border-cyan-400/40 bg-[#17151f]/90 backdrop-blur-xl rounded-xl px-3 md:px-4 py-3 shadow-[0_0_25px_rgba(34,211,238,0.10)]">
             <span className="bg-gradient-to-r from-purple-300 to-cyan-300 bg-clip-text text-transparent text-sm font-semibold">
               ✦ Software Engineer
             </span>
