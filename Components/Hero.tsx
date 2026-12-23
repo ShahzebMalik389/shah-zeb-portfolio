@@ -168,7 +168,7 @@ export default function Hero() {
           {/* Description */}
           <motion.p
             variants={itemVariants}
-            className="text-gray-400 leading-8 mt-7 max-w-xl text-base md:text-lg"
+           className="text-gray-400 leading-7 md:leading-8  md:mt-7 max-w-xl text-sm sm:text-base md:text-lg px-1 sm:px-0"
           >
             I design and develop modern, responsive and
             scalable web applications. Passionate about
@@ -179,11 +179,11 @@ export default function Hero() {
           {/* Buttons */}
           <motion.div
             variants={itemVariants}
-            className="flex flex-wrap gap-4 mt-9"
+           className="flex flex-row flex-nowrap gap-2 sm:gap-4 mt-9 w-full"
           >
             <a
               href="#projects"
-              className="flex items-center gap-3 px-7 py-4 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-500 hover:to-cyan-400 transition-all shadow-lg shadow-purple-600/20 font-semibold"
+             className="flex flex-1 min-w-0 justify-center items-center gap-1.5 sm:gap-3 px-2 sm:px-7 py-3 sm:py-4 text-[11px] sm:text-base whitespace-nowrap rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-500 hover:to-cyan-400 hover:scale-105 transition-all duration-300 shadow-lg shadow-purple-600/20 font-semibold"
             >
               View Projects
               <ArrowRight size={19} />
@@ -194,7 +194,7 @@ export default function Hero() {
   download="Shah-Zeb-CV.pdf"
   target="_blank"
   rel="noopener noreferrer"
-  className="flex items-center gap-3 px-7 py-4 rounded-xl border border-cyan-400/30 hover:border-purple-400 hover:bg-purple-500/10 transition-all font-semibold"
+ className="flex flex-1 min-w-0 justify-center items-center gap-1.5 sm:gap-3 px-2 sm:px-7 py-3 sm:py-4 text-[11px] sm:text-base whitespace-nowrap rounded-xl border border-cyan-400/30 hover:border-purple-400 hover:bg-purple-500/10 hover:scale-105 transition-all duration-300 font-semibold"
 >
   <Download size={19} />
   Download CV
