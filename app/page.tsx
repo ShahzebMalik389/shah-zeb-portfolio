@@ -12,10 +12,10 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
-      <About/>
       <Skills/>
+       <Projects/>
       <Services/>
-      <Projects/>
+      <About/>
       <Contact/>
     </main>
   );
