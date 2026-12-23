@@ -73,7 +73,7 @@ export default function Skills() {
           </h2>
         </motion.div>
 
-        <div className="flex flex-wrap gap-4">
+        <div  className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
           {skills.map((skill, index) => (
             <motion.div
               key={skill.name}
@@ -82,13 +82,13 @@ export default function Skills() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.08, duration: 0.5 }}
               whileHover={{ y: -7, scale: 1.06 }}
-              className="group flex items-center gap-3 px-5 py-4 min-w-[155px] rounded-xl border border-white/10 bg-[#111118] hover:border-purple-400/60 hover:bg-[#171522] transition-all duration-300 cursor-pointer"
+              className="group flex items-center gap-2 px-2 sm:px-4 py-3 sm:py-4 w-full min-w-0 rounded-xl border border-white/10 bg-[#111118] hover:border-purple-400/60 hover:bg-[#171522] transition-all duration-300 cursor-pointer"
             >
               <div className="w-9 h-9 flex items-center justify-center">
                 <img
                   src={skill.logo}
                   alt={skill.name}
-                  className="w-9 h-9 object-contain transition-transform duration-300 group-hover:scale-125"
+                  className="w-7 h-7 sm:w-9 sm:h-9 shrink-0 flex items-center justify-center"
                 />
               </div>
 
