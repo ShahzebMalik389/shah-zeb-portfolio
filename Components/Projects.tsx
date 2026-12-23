@@ -26,14 +26,14 @@ const projects = [
     github: "https://github.com/ShahzebMalik389/TimeTableGen11",
   },
   {
-    title: "Portfolio Website",
-    category: "Frontend Development",
+    title: "MELCA – Modern Academy Management Website",
+    category: "Full-Stack Academy Project",
     description:
-      "A modern, responsive personal portfolio website built to showcase my skills, professional experience, and creative projects. ",
-    image: "/images/portfolio.png",
-    tech: ["Html","Css","Bootstrap","React.js"],
-    live: "https://shahzebmalik389.github.io/Portflio/",
-    github: "https://github.com/ShahzebMalik389/Portflio",
+      "Responsive academy website featuring course details, staff mem with Next.js and Tailwind CSS. ",
+    image: "/images/academy.png",
+    tech: ["Next.js","TypeScript","TailwindCss","MongoDb"],
+    live: "https://academyproject-six.vercel.app/",
+    github: "https://github.com/ShahzebMalik389/academyProject",
   },
 ];
 
