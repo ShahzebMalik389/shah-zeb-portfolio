@@ -190,13 +190,15 @@ export default function Hero() {
             </a>
 
             <a
-              href="/Shah-Zeb-Cv.pdf"
-              download="/Shah-Zeb-Cv.pdf"
-              className="flex items-center gap-3 px-7 py-4 rounded-xl border border-cyan-400/30 hover:border-purple-400 hover:bg-purple-500/10 transition-all font-semibold"
-            >
-              <Download size={19} />
-              Download CV
-            </a>
+  href="/Shah-Zeb-CV.pdf"
+  download="Shah-Zeb-CV.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center gap-3 px-7 py-4 rounded-xl border border-cyan-400/30 hover:border-purple-400 hover:bg-purple-500/10 transition-all font-semibold"
+>
+  <Download size={19} />
+  Download CV
+</a>
           </motion.div>
 
           {/* EXPERIENCE STATS - DIRECTLY VISIBLE */}
