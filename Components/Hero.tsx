@@ -191,7 +191,7 @@ export default function Hero() {
 
             <a
               href="/Shah-Zeb-Cv.pdf"
-              download
+              download="/Shah-Zeb-Cv.pdf"
               className="flex items-center gap-3 px-7 py-4 rounded-xl border border-cyan-400/30 hover:border-purple-400 hover:bg-purple-500/10 transition-all font-semibold"
             >
               <Download size={19} />
